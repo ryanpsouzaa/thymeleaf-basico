@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <title>Workshop</title>
+    </head>
+    <body>
+        <ul>
+            <li th:each="tarefa : ${tarefas}">
+                <strong th:text="${tarefa.nome}"></strong>
+                <span th:text="${tarefa.descricao}"></span>
+            </li>
+        </ul>
+        <a href="/criar">Cadastrar tarefa</a>
+    </body>
+</html>
